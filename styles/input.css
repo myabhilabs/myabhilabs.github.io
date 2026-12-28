@@ -837,6 +837,17 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
   margin-top: 0.25rem;
 }
 
+/* ── App FAQ ───────────────────────────────────────── */
+.app-faq { max-width: 700px; margin: 0 auto 4rem; padding: 0 2rem; }
+.app-faq__heading {
+  font-size: 28px; font-weight: 700; line-height: 1.2;
+  color: var(--text-1); margin-bottom: 1rem;
+}
+.app-faq__item { padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
+.app-faq__item:last-child { border-bottom: 0; }
+.app-faq__q { font-size: 17px; font-weight: 600; color: var(--text-1); margin-bottom: 0.375rem; }
+.app-faq__a { font-size: 16px; line-height: 1.7; color: var(--text-2); }
+
 /* ── Download CTA ──────────────────────────────────── */
 .download-cta {
   background: rgba(13,148,136,0.08);
