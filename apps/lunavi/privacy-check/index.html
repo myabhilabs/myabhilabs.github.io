@@ -113,7 +113,7 @@
     <p>This scan has limits. It covers an older version, it detects known trackers only, and it is not a security audit.</p>
 
     <h2 id="permissions-heading">Every permission and why</h2>
-    <p>Google Play calls the camera permission “take pictures and videos”. Its list leaves out notifications, foreground service and biometrics, so we include them here.</p>
+    <p>Google Play calls the camera permission “take pictures and videos”. Its list leaves out notifications, foreground service, biometrics and the internal app permission, so we include them here.</p>
     <div class="guide-table-wrap" role="region" aria-labelledby="permissions-heading" tabindex="0">
       <table class="guide-table guide-table--perms">
         <thead>
@@ -128,6 +128,7 @@
           <tr><th scope="row">Fingerprint and biometrics</th><td>Unlocks App Lock, if you turn on biometric unlock.</td></tr>
           <tr><th scope="row">View network connections</th><td>Lets an app see whether a connection exists. It does not let an app send or receive data.</td></tr>
           <tr><th scope="row">Google Play license check</th><td>Lets an app check its license with the Google Play app. It is not internet access. Google Play lists it, but it is not in the version 2.1.0 file we uploaded.</td></tr>
+          <tr><th scope="row">Internal app permission</th><td>Stops other apps from sending messages to parts of Lunavi that are only for Lunavi. Android's developer tools add it. Exodus lists it as DYNAMIC_<wbr>RECEIVER_<wbr>NOT_<wbr>EXPORTED_<wbr>PERMISSION.</td></tr>
         </tbody>
       </table>
     </div>
