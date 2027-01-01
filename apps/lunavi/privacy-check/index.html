@@ -80,7 +80,7 @@
       <a href="/">Abhi Labs</a> <span aria-hidden="true">/</span> <a href="/apps/lunavi/">Lunavi</a> <span aria-hidden="true">/</span> <span aria-current="page">Privacy check</span>
     </nav>
     <h1>Check our privacy claims yourself</h1>
-    <p class="updated">Last checked: January 1, 2027, for Lunavi 2.1.0</p>
+    <p class="updated">Last checked: January 1, 2027</p>
 
     <h2>Short answer</h2>
     <p>Lunavi does not ask Android for internet access, so it cannot send your logs anywhere. You don't have to take our word for it. Here is how to check.</p>
@@ -89,7 +89,7 @@
     <ol>
       <li>Open <a href="https://play.google.com/store/apps/details?id=com.abhilabs.lunavi" target="_blank" rel="noopener">Lunavi on Google Play</a>.</li>
       <li>Open “About this app”.</li>
-      <li>Find the app permissions and open the full list.</li>
+      <li>Scroll to the end. Under “App permissions”, open “See more”.</li>
     </ol>
     <p>“Full network access” is not in the list. That is the name Google Play uses for internet access. It may also appear as “have full network access”.</p>
     <p>“View network connections” is in the list. It only lets an app see whether a connection exists. It does not let an app send or receive data.</p>
@@ -97,10 +97,10 @@
     <h2>Check on your phone</h2>
     <ol>
       <li>Open Settings, then Apps, then Lunavi.</li>
-      <li>Open Permissions.</li>
-      <li>Open the menu and choose the option that shows all permissions.</li>
+      <li>Open “Permissions”.</li>
+      <li>Open the three-dot menu and choose “All permissions”.</li>
     </ol>
-    <p>Names vary by phone. Look for the same two entries as on Google Play.</p>
+    <p>Look for the same two entries as on Google Play. Menu names vary by phone. We checked these steps and the Google Play steps on one Samsung phone with Android 17 and Lunavi 2.2.1.</p>
 
     <h2>Check with a computer</h2>
     <p>This one is for technical readers. Connect a phone that has Lunavi installed and USB debugging turned on, then run:</p>
@@ -113,7 +113,7 @@
     <p>This scan has limits. It covers an older version, it detects known trackers only, and it is not a security audit.</p>
 
     <h2 id="permissions-heading">Every permission and why</h2>
-    <p>Google Play calls the camera permission “take pictures and videos”. Its list leaves out notifications, foreground service, biometrics and the internal app permission, so we include them here.</p>
+    <p>Google Play calls the camera permission “take pictures and videos”. The Google Play website shows a shorter list than the Google Play app. Neither shows the internal app permission, so we include it here.</p>
     <div class="guide-table-wrap" role="region" aria-labelledby="permissions-heading" tabindex="0">
       <table class="guide-table guide-table--perms">
         <thead>
