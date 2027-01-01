@@ -1239,6 +1239,55 @@ html[data-theme="light"] .theme-toggle .icon-moon { display: block; }
 .prose-page li { font-size: 15px; color: var(--text-2); line-height: 1.75; margin-bottom: 0.35rem; }
 .prose-page a { color: var(--accent); }
 
+/* ── Guide pages (Lunavi privacy check, comparison) ── */
+.guide-page { max-width: 760px; }
+.guide-page--wide { max-width: 1080px; }
+.guide-page--wide > :not(.guide-table-wrap) { max-width: 720px; }
+.guide-page h2 { font-size: 22px; }
+.guide-page h3 { font-size: 16px; font-weight: 700; color: var(--text-1); margin: 1.5rem 0 0.375rem; }
+.guide-page p, .guide-page li { font-size: 16px; }
+.guide-page ul { list-style: disc; }
+.guide-page ol { list-style: decimal; margin: 0.5rem 0 1rem 1.25rem; }
+.guide-page a { color: color-mix(in srgb, var(--accent-text) 80%, var(--text-1)); text-decoration: underline; }
+.guide-page h1 { line-height: 1.2; margin-bottom: 1rem; }
+.guide-page strong { color: var(--text-1); font-weight: 600; }
+.guide-page .updated { font-size: 14px; color: var(--text-2); margin-bottom: 1rem; }
+.guide-page .guide-crumbs { font-size: 14px; color: var(--text-2); margin-bottom: 1.25rem; }
+.guide-page .guide-hint { display: none; font-size: 14px; }
+.guide-page .guide-disclaimer {
+  font-size: 13px; margin: 2.5rem 0 0; padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+.guide-page code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 14px; color: var(--text-1); }
+.guide-code {
+  overflow-x: auto; margin: 0 0 1rem; padding: 0.875rem 1rem;
+  border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--card-bg);
+}
+.guide-table-wrap {
+  overflow-x: auto; margin: 0.75rem 0 1.25rem;
+  border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--bg);
+}
+.guide-table { width: 100%; border-collapse: collapse; }
+.guide-table th, .guide-table td {
+  font-size: 14px; line-height: 1.5; text-align: left; vertical-align: top;
+  padding: 0.75rem 0.875rem; border-bottom: 1px solid var(--border); color: var(--text-2);
+}
+.guide-table th { font-weight: 600; color: var(--text-1); }
+.guide-table tbody tr:last-child > * { border-bottom: 0; }
+.guide-table--compare { min-width: 860px; }
+.guide-table--compare th:first-child {
+  position: sticky; left: 0; width: 120px; background: var(--bg);
+  border-right: 1px solid var(--border);
+}
+@media (max-width: 900px) {
+  .guide-page .guide-hint { display: block; }
+}
+@media (max-width: 600px) {
+  .guide-page { padding: 7rem 1.25rem 4rem; }
+  .guide-table--compare th:first-child { width: 96px; }
+  .guide-table--perms th:first-child { width: 124px; }
+}
+
 /* ===== Privacy / Legal pages (elite) ===== */
 
 /* Reading progress bar */
